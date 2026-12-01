@@ -1,107 +1,118 @@
-# 🚀 Machine Learning Journey
+# 1. Machine Learning Journey
 
-Welcome to my Machine Learning repository!
+My machine learning notebook collection: algorithms implemented from scratch and
+with libraries, the maths behind them, and small practical projects, added as I learn.
 
-This repository documents my journey of learning Machine Learning, Data Science, and Artificial Intelligence. It contains algorithm implementations, mathematical intuitions, coding exercises, and practical projects that I build while studying and experimenting with different ML concepts.
+## 2. Table of Contents
 
-## 🎯 Objective
+1. [Project Title & Description](#1-machine-learning-journey)
+2. [Table of Contents](#2-table-of-contents)
+3. [Project Overview](#3-project-overview)
+4. [Features](#4-features)
+5. [Screenshots / Demo](#5-screenshots--demo)
+6. [Technology Stack](#6-technology-stack)
+7. [System Architecture](#7-system-architecture)
+8. [Project Structure](#8-project-structure)
+9. [Installation & Setup](#9-installation--setup)
+10. [Usage Guide](#10-usage-guide)
+11. [API Documentation](#11-api-documentation)
+12. [Database Schema](#12-database-schema)
+13. [Testing](#13-testing)
+14. [Security](#14-security)
+15. [Contributing](#15-contributing)
+16. [Contact & Acknowledgements](#16-contact--acknowledgements)
 
-The goal of this repository is to:
+## 3. Project Overview
 
-- Understand the mathematics behind Machine Learning algorithms.
-- Implement algorithms from scratch using Python.
-- Explore library-based implementations and compare results.
-- Build a strong foundation in Statistics, Probability, and Machine Learning.
-- Track my progress and learning over time.
+Understanding **why** an algorithm works matters as much as knowing how to call
+it. So each topic is implemented from scratch first (NumPy, plain Python), then
+compared with the library version. Every notebook has a matching `.py` export.
 
-## 📚 Topics Covered
+## 4. Features
 
-### Supervised Learning
-- Linear Regression
-- Logistic Regression
-- K-Nearest Neighbors (KNN)
-- Naive Bayes Classifier
-  - Categorical Naive Bayes
-  - Gaussian Naive Bayes
-- Decision Trees
-- Random Forest
-- Support Vector Machines (SVM)
+What is in the repository today:
 
-### Unsupervised Learning
-- K-Means Clustering
-- Hierarchical Clustering
-- Principal Component Analysis (PCA)
+| Area | Topic | Files |
+|---|---|---|
+| Supervised | Linear regression (basic, on a student dataset) | `linear_regression.py`, notebook, `student_info.csv` |
+| Supervised | Gradient descent | `gradient_descent.py`, notebook |
+| Supervised | Mini-batch gradient descent | `mini_batch_gradient_descent.py`, notebook |
+| Supervised | Naive Bayes (Play Tennis dataset) | notebook |
+| Unsupervised | Apriori algorithm, supermarket basket analysis | `.py`, notebook, dataset |
+| Unsupervised | K-Means clustering with the elbow method | notebook, PDF of methods for choosing K |
 
-### Deep Learning
-- Neural Networks
-- Perceptrons
-- TensorFlow Basics
-- PyTorch Basics
+Planned next: batch and stochastic gradient descent (folders are ready),
+logistic regression, decision trees, random forest, SVM, PCA, neural networks.
 
-### Mathematics for Machine Learning
-- Linear Algebra
-- Probability
-- Statistics
-- Calculus
-- Optimization Techniques
+## 5. Screenshots / Demo
 
-### Data Processing
-- Data Cleaning
-- Feature Engineering
-- Feature Scaling
-- Data Visualization
+The notebooks are saved with their outputs, so GitHub shows every chart and table
+directly: open any `.ipynb` file in the browser.
 
-## 🛠️ Technologies Used
+## 6. Technology Stack
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-Learn
-- TensorFlow
-- PyTorch
-- Jupyter Notebook
+Python, NumPy, pandas, Matplotlib, Seaborn, scikit-learn, mlxtend (Apriori),
+kagglehub (dataset download), Jupyter / Google Colab.
 
-## 📂 Repository Structure
+## 7. System Architecture
+
+Not applicable: each notebook is a standalone lesson.
+
+## 8. Project Structure
 
 ```text
 Machine-Learning-Journey/
-│
 ├── Supervised_Learning/
-├── Unsupervised_Learning/
-├── Deep_Learning/
-├── Mathematics/
-├── Datasets/
-├── Notes/
+│   ├── Linear Regression/
+│   │   ├── Linear_Regression_Basic Code/      # notebook, .py, DataSet/student_info.csv
+│   │   └── Gradient_Descent/                  # GD, mini-batch GD (batch and stochastic: planned)
+│   └── Naive_Bayes_Classifer/                 # Play Tennis notebook
+├── Unsupervised-Learning/
+│   ├── Association_Rule_Mining/Apriori_Algorithm/
+│   └── K-Means Clustering/                    # elbow method notebook + PDF
+├── LICENSE
 └── README.md
 ```
 
-## 💡 Learning Philosophy
+## 9. Installation & Setup
 
-I believe that understanding *why* an algorithm works is just as important as knowing *how* to use it. Therefore, whenever possible, I implement algorithms from scratch to gain a deeper understanding of the underlying mathematics and logic.
+```bash
+git clone https://github.com/Orange5994/Machine-Learning-Journey.git
+cd Machine-Learning-Journey
+pip install numpy pandas matplotlib seaborn scikit-learn mlxtend kagglehub jupyter
+jupyter notebook
+```
 
-## 📈 Current Progress
+Or open any notebook directly in Google Colab.
 
-- [x] Python Fundamentals
-- [x] Statistics Basics
-- [x] Probability Basics
-- [x] Categorical Naive Bayes
-- [x] Gaussian Naive Bayes
-- [x] Linear Regression
-- [x] Logistic Regression
-- [ ] Decision Trees
-- [ ] Random Forest
-- [ ] Deep Learning Fundamentals
+## 10. Usage Guide
 
-## 🤝 Contributions
+Open a topic's notebook and run the cells top to bottom. The `.py` files are the
+same code exported from Colab and can be run with `python <file>.py`. Where a
+notebook reads a dataset, check that its path points to the CSV in the same folder.
 
-This repository is primarily for learning purposes, but suggestions, improvements, and discussions are always welcome.
+## 11. API Documentation
 
-## ⭐ Connect With Me
+Not applicable.
 
-If you find this repository useful or would like to discuss Machine Learning, feel free to connect with me on LinkedIn and GitHub.
+## 12. Database Schema
 
----
+Not applicable; the small datasets are CSV files next to their notebooks.
 
-*"The best way to learn Machine Learning is not only to use algorithms but to understand and build them."*
+## 13. Testing
+
+No automated tests. Results are checked by comparing the from-scratch version with
+the library version in the same notebook.
+
+## 14. Security
+
+No secrets or personal data are stored here.
+
+## 15. Contributing
+
+This is my learning log, but corrections and suggestions are welcome as issues.
+
+## 16. Contact & Acknowledgements
+
+- Author: **Sahil Kumar** · GitHub [@Orange5994](https://github.com/Orange5994)
+- *"The best way to learn machine learning is not only to use algorithms but to understand and build them."*
